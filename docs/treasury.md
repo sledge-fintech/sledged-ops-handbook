@@ -2,6 +2,7 @@
 
 | Wallet | Address |
 | --- | --- |
+| Operational wallet | 0x1186fcb478586338d86e116db853e2a8079745d3 |
 | Org cold settlement wallet | 0x0e32cB36951246DE56E13852E92799EDFeF4e56E |
 | Hot relayer | 0xe1027a72475646487b91b15c1293777e549d527e |
 | Ops gas | 0xcc238f02c12abb4a6dcb46a058fee9812ff5bae4 |
